@@ -97,7 +97,7 @@ Table 4: Research context, funding, contributors
 </table>
 <h2 id="sources">The sources of Teop descriptions and example sentences</h2>
 
-Nearly all Teop descriptions and example sentences are quotations from the <a href="dobes.mpi.nl/projects/teop/">Teop Language Corpus</a>, which comprises folktales, personal narratives, descriptions, conversations about the culture, and texts that are collections of isolated sentences. All texts are given an ID consisting of abbreviation of the authors’ names, a number and a letter that distinguishes four types of text (see Table 5). 124 example sentences come from fieldnotes. These often, but not consistently contain the native speaker’s name and the year of collection.
+Nearly all Teop descriptions and example sentences are quotations from the <a href="https://hdl.handle.net/1839/cb80e4b8-978d-44c1-bfa3-d47bf702f8d0">Teop Language Corpus</a>, which comprises folktales, personal narratives, descriptions, conversations about the culture, and texts that are collections of isolated sentences. All texts are given an ID consisting of abbreviation of the authors’ names, a number and a letter that distinguishes four types of text (see Table 5). 124 example sentences come from fieldnotes. These often, but not consistently contain the native speaker’s name and the year of collection.
 
 Table 5: Types of text
 <table class="table table-bordered" table="">
