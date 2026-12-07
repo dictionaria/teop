@@ -30,7 +30,6 @@ Most speakers are literate in Teop, all of them are bilingual in Teop and Tok Pi
 <h2 id="content">Content</h2>
 
 Table 2: Content of this dictionary
-Table 2: Content of this dictionary
 <table class="table table-bordered" table="">
 <tbody>
 <tr><td>Dialect</td><td>Coastal dialect</td></tr>
@@ -168,7 +167,7 @@ Table 7: Part-of-speech classification of single words and MWEs
 <tr><td>INTERJECTION</td><td></td></tr>
 <tr><td>INTERROGATIVE CONSTR</td><td>a construction that consists of an interrogative adverb and an additional element like an adverb, preposition or relative clause</td></tr>
 <tr><td>LINKER</td><td>a word that links modifiers of a variety of forms to nouns and verbs or functions as a predicate marked for tense and aspect</td></tr>
-<tr><td>LINKER CONSTR</td><td>a construction headed by the linker</td>
+<tr><td>LINKER CONSTR</td><td>a construction headed by the linker</td></tr>
 <tr><td>N1</td><td>noun of the 1st class marked by articles of the first class</td></tr>
 <tr><td>N1.CONSTR</td><td>a construction that can substitute for a noun of the 1st class in the formation of a noun phrase</td></tr>
 <tr><td>N1/N2.CONSTR</td><td>a construction that can substitute for a noun of the 1st and 2nd class in the formation of a noun phrase</td></tr>
@@ -200,7 +199,7 @@ Table 7: Part-of-speech classification of single words and MWEs
 <tr><td>VT.CONSTR</td><td>a construction that can substitute for a transitive verb in various syntactic functions</td></tr>
 <tr><td>VT/VD</td><td>a verb that can be used transitively and ditransitively</td></tr>
 <tr><td>VT/VD.CONSTR</td><td>a construction that can substitute for an adjective in various syntactic functions</td></tr>
-</tr></tbody>
+</tbody>
 </table>
 <h2 id="abbreviations">Abbreviations of glosses</h2>
 All complex words and MWEs are glossed.

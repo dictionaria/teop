@@ -16543,13 +16543,6 @@
         "type": "image",
         "fname": "tagana2.JPG",
         "derived": {
-            "2ec0f253611314d344a1f030a90b7482": {
-                "downloadUrl": "https://zenodo.org/records/21628368/files/media_4.zip",
-                "pathInZip": "media/EAEA0-4/EAEA0-4F2E-EB92-6A02-0/thumbnail.jpg",
-                "mediaType": "image/jpeg",
-                "type": "thumbnail",
-                "fname": "thumbnail.jpg"
-            },
             "0f9a55107e90309f94e3472203ce4f5b": {
                 "downloadUrl": "https://zenodo.org/records/21628368/files/media_4.zip",
                 "pathInZip": "media/EAEA0-4/EAEA0-4F2E-EB92-6A02-0/web.jpg",
